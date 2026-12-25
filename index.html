@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="ky">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Organic Fruit &amp; Vegetables</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <header class="header">
+        <div class="container nav-wrap">
+            <nav class="nav-links" id="navLinks">
+                <a href="#about">About Us</a>
+                <a href="#service">Service</a>
+                <a href="#special">Menu</a>
+                <a href="#footer">Contact</a>
+            </nav>
+
+            <a href="#" class="logo" aria-label="Logo">🌿</a>
+
+            <div class="nav-actions">
+                <button class="icon-btn" id="searchBtn" aria-label="Search">🔍</button>
+                <button class="icon-btn cart-btn" id="cartBtn" aria-label="Cart">
+                    🛒 <span class="cart-count" id="cartCount">0</span>
+                </button>
+                <button class="btn-primary" id="registerBtn">Register Now</button>
+                <button class="burger" id="burgerBtn" aria-label="Menu">☰</button>
+            </div>
+        </div>
+
+        <div class="search-bar" id="searchBar" hidden>
+            <div class="container">
+                <input type="text" id="searchInput" placeholder="Мөмө-жемиш же жашылча издөө..." />
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero -->
+        <section class="hero container" id="about">
+            <div class="hero-top">
+                <h1>Organic Fruit &amp; Vegetables</h1>
+                <p class="lead">
+                Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard
+                dummy text ever since the 1500s, when an unknown printer took a galley...
+                </p>
+                <button class="btn-order" id="orderNowBtn">
+                    <span>Order Now</span>
+                    <span class="arrow-circle">→</span>
+                </button>
+            </div>
+
+            <div class="hero-grid">
+                <div class="hero-visual glow-card">
+                    <img src="/img/vegetables-fruits-white_55883-892 1.png" alt="">
+                </div>
+
+                <div class="stats-col">
+                    <div class="stat-card glow-card">
+                        <span class="stat-icon">👤</span>
+                        <div>
+                            <strong>30K</strong>
+                            <small>User Order</small>
+                        </div>
+                    </div>
+                    <div class="stat-card glow-card">
+                        <span class="stat-icon">⭐</span>
+                        <div>
+                            <strong>20K</strong>
+                            <small>Reviews (4.8)</small>
+                        </div>
+                    </div>
+                    <div class="stat-card glow-card">
+                        <span class="stat-icon">📦</span>
+                        <div>
+                            <strong>300</strong>
+                            <small>Items</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why We Are The Best -->
+        <section class="why-section container" id="service">
+            <div class="section-head">
+                <h2>Why We Are The Best?</h2>
+                <p class="lead">
+                Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard
+                dummy text ever since the 1500s, when an unknown printer took a galley...
+                </p>
+            </div>
+
+            <div class="why-grid">
+                <div class="feature-list">
+                    <article class="feature-card glow-card">
+                        <div class="feature-icon">🚚</div>
+                        <div>
+                            <h3>Fastest Delivery Service</h3>
+                            <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+                        </div>
+                    </article>
+
+                    <article class="feature-card active glow-card">
+                        <div class="feature-icon">📱</div>
+                        <div>
+                            <h3>Online Order Service</h3>
+                            <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+                        </div>
+                    </article>
+
+                    <article class="feature-card glow-card">
+                        <div class="feature-icon">🕒</div>
+                        <div>
+                            <h3>24/7 Service</h3>
+                            <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="courier-visual glow-card">
+                    <div class="courier-ring">
+                        <img src="/img/groceries-packages-delivery-covid-19-quarantine-shopping-concept-smiling-handsome-bearded-courier-red-uniform-bring-food-package-grocery-order-client-box-look-amused_1258-16715-removebg-preview 1.png" alt="">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Special Items -->
+        <section class="special-section container" id="special">
+            <div class="special-grid">
+                <div class="collage-grid">
+                    <img src="/img/Group 5287.png" alt="">
+                </div>
+
+                <div class="special-content">
+                    <h2>Explore Our Special Items</h2>
+                    <p class="lead">
+                    Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard
+                    dummy text ever since the 1500s, when an unknown printer...
+                    </p>
+                    <button class="btn-order" id="exploreBtn">
+                        <span>Explore Now</span>
+                        <span class="arrow-circle">→</span>
+                    </button>
+                   <img src="/img/fresh-melientha-suavis-pierre-leaves-white-surface_51524-12145.png" alt="">
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="reviews-section container">
+            <div class="reviews-grid">
+                <div class="reviews-copy">
+                    <h2>What Our Customers Say About Us</h2>
+                    <p class="lead" id="reviewText">
+                    Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard
+                    dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen
+                    book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially
+                    unchanged. It was popularis
+                    </p>
+                    <h3 id="reviewAuthor">Ahmed Hridoy</h3>
+                    <div class="stars" id="reviewStars">★★★★☆</div>
+
+                    <div class="slider-controls">
+                        <button class="circle-btn" id="prevReview" aria-label="Previous">←</button>
+                        <button class="circle-btn active" id="nextReview" aria-label="Next">→</button>
+                    </div>
+                </div>
+
+                <div class="review-visual">
+                <img src="/img/Mask Group (2).png" alt="">
+                    <div class="review-badge glow-card">
+                        <span class="badge-stars">★★★★★</span>
+                        <div class="avatars-row">
+                            <span>👩🏻</span><span>👨🏽</span><span>👩🏼</span><span>🧔🏻</span>
+                            <span class="plus">+</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Download App -->
+        <section class="app-section container">
+            <div class="app-grid">
+                <div class="phone-visual glow-card">
+                    <div class="phone-screen">
+                        <img src="/img/Снимок экрана 2026-12-25 180844.png" alt="">
+                        <span class="mini-tag">Organic Store</span>
+                        <strong>Fresh Basket</strong>
+                        <button class="mini-btn" id="appOrderBtn">Order Now</button>
+                    </div>
+                </div>
+
+                <div class="app-copy">
+                    <span class="pill">Download App</span>
+                    <h2>Simple Way To Order Your Organic Fruit</h2>
+                    <p class="lead">
+                    Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard
+                    dummy text ever since the 1500s, when an unknown printer...
+                    </p>
+                    <div class="store-buttons">
+                        <button class="store-btn"> App Store</button>
+                        <button class="store-btn">▶ Google Play</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer" id="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <div class="logo">🌿</div>
+                <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard
+                dummy text ever since the 1500s, when an unknown printer...</p>
+            </div>
+
+            <div>
+                <h4>Navigation</h4>
+                <ul>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#service">Service</a></li>
+                    <li><a href="#special">Menu</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4>Resources</h4>
+                <ul>
+                    <li><a href="#footer">Reviews</a></li>
+                    <li><a href="#footer">Blog</a></li>
+                    <li><a href="#footer">Update News</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4>Contact Us</h4>
+                <p>Email: hello@organic-store.example</p>
+                <div class="socials">
+                    <a href="#footer" aria-label="Facebook">f</a>
+                    <a href="#footer" aria-label="Twitter">𝕏</a>
+                    <a href="#footer" aria-label="Instagram">◎</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="app.js"></script>
+</body>
+
+</html>
